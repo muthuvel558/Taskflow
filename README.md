@@ -24,9 +24,4 @@ using React, Flask, and MySQL.
 - View Task Status
 
 ## Technologies Used
-
-Frontend: React.js
-
-Backend: Python Flask
-
-Database: MySQL
+- React.js,HTML,CSS,javascript
